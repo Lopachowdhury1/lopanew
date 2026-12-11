@@ -1,5 +1,4 @@
-# lopanew
-Assignment 1
+
 Deploying domain,creating user&group,join vm
 Set ip
 Host only
