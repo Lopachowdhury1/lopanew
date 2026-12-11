@@ -1,6 +1,8 @@
 
-Deploying domain,creating user&group,join vm/
+Deploying domain,creating user&group,join vm
+
 Set ip
+
 Host only
 Off firewall
 Join domain
