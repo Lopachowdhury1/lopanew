@@ -7,6 +7,7 @@ Host only
 Off firewall
 Join domain
 LLMNRpoisoning
+
 sudo apt update
 
 
