@@ -42,6 +42,26 @@ hashcat -m 5600 hash.txt password.txt
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 SMB
 
 
