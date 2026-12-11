@@ -43,6 +43,9 @@ hashcat -m 5600 hash.txt password.txt
 
 
 SMB
+
+
+
 Kali Linux 
 Bash
 echo "192.168.10.2" > target.txt
