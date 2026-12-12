@@ -418,8 +418,7 @@ http://192.168.10.3/drop/
 
 ## ** new terminal cd download  **
 
-mkdir -p ~/bh_data && cd ~/bh_data
-bloodhound-python -u Administrator -p 'poi*8' -d lopa.com -ns 192.168.10.1 -c All –zip
+bloodhound-python -u Administrator -p 'poi*8' -d lopa.com -ns 192.168.10.1 -c All --zip
 
 ##Note: Jodi bloodhound-python: command not found dekhay, tahole samoyik bhabe Kali-te NAT adapter diye sudo apt update && sudo apt install -y bloodhound.py kore abar Host-Only lab network-e firie ene oporer command-ta chalabe).
 
