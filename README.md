@@ -350,11 +350,7 @@ select -No if a dashboard
 
 ## ** Docker Service Start & BloodHound CE Download **
 
-sudo systemctl enable --now docker
-sudo mkdir -p /bloodhound
-cd /bloodhound
-sudo curl -L https://ghst.ly/getbhce -o docker-compose.yml
-sudo docker-compose up -d
+sudo systemctl enable --now docker && sudo mkdir -p /bloodhound && cd /bloodhound && sudo curl -L https://ghst.ly/getbhce -o docker-compose.yml && sudo docker-compose up -d
 
 
 #Verify: sudo docker compose ps - Enter—6/6 containers Up / healthy
