@@ -368,6 +368,11 @@ sudo docker-compose logs bloodhound | grep -i "Initial Password Set To:"
 
 http://localhost:8080/ui/login
 
+
+##if it not open
+
+cd /bloodhound && sudo docker compose up -d
+
 then Username: admin and Password: oporer copy kora Initial Password
 
 Login credentials dao:
