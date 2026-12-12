@@ -308,12 +308,7 @@ https://github.com/ParrotSec/mimikatz
 1.Lab Network back to (NAT and change ip automatic):
 
 
-New-Item -ItemType Directory -Path "C:\Tools" -Force
-[Net.ServicePointManager]::SecurityProtocol = [Net.SecurityProtocolType]::Tls12
-Invoke-WebRequest -Uri "https://github.com/davidprowe/BadBlood/archive/refs/heads/master.zip" -OutFile "C:\Tools\BadBlood.zip"
-Expand-Archive -Path "C:\Tools\BadBlood.zip" -DestinationPath "C:\Tools" -Force
-Rename-Item -Path "C:\Tools\BadBlood-master" -NewName "BadBlood"
-Get-ChildItem C:\Tools\BadBlood
+New-Item -ItemType Directory -Path "C:\Tools" -Force; [Net.ServicePointManager]::SecurityProtocol = [Net.SecurityProtocolType]::Tls12; Invoke-WebRequest -Uri "https://github.com/davidprowe/BadBlood/archive/refs/heads/master.zip" -OutFile "C:\Tools\BadBlood.zip"; Expand-Archive -Path "C:\Tools\BadBlood.zip" -DestinationPath "C:\Tools" -Force; Rename-Item -Path "C:\Tools\BadBlood-master" -NewName "BadBlood" -Force; Get-ChildItem C:\Tools\BadBlood
 
 
 1.Lab Network back to (Host-Only check ip):
