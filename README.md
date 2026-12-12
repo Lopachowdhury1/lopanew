@@ -397,9 +397,13 @@ sudo mkdir -p /var/www/html/drop && sudo find ~/Downloads -name "SharpHound.exe"
 ##  ** if error then use **
 
 cd /home/kali/Downloads
+
 unzip -o *SharpHound*.zip
+
 sudo find /home/kali/Downloads -name "SharpHound.exe" -exec cp {} /var/www/html/drop/ \;
+
 sudo systemctl start apache2
+
 ls -l /var/www/html/drop/
 
 
