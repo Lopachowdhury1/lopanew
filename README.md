@@ -354,6 +354,8 @@ sudo systemctl enable --now docker && sudo mkdir -p /bloodhound && cd /bloodhoun
 
 
 #Verify: sudo docker compose ps - Enter—6/6 containers Up / healthy
+##if afterr verify file not configuted then
+mkdir -p /bloodhound && cd /bloodhound && curl -L https://ghst.ly/getbhce -o docker-compose.yml && docker compose up -d
 
 ## ** Initial Admin Password **
 
