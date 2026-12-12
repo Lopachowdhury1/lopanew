@@ -316,6 +316,7 @@ New-Item -ItemType Directory -Path "C:\Tools" -Force; [Net.ServicePointManager]:
 2. VM Snapshot
    
 # Disclaimer Screen Bypass:
+Set-ExecutionPolicy Bypass -Scope Process -Force; cd C:\Tools\BadBlood; .\Invoke-BadBlood.ps1
 
 •	PowerShell windows –bethore click- keyboard-e Enter
  Screen-e confirmation prompt -badblood
