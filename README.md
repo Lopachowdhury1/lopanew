@@ -443,4 +443,87 @@ MATCH p=shortestPath((u:User)-[*1..]->(g:Group {name:"DOMAIN ADMINS@LOPA.COM"}))
 
 
 
+## Organizational Unit (OU), User and Group Active Directory Users 
+
+Windows Server -Server Manager -> Tools -> Active Directory Users and Computers-click
+
+o	lopa.com expand
+
+o	lopa.com-right click- New -> Organizational Unit select
+name IT_Department and OK 
+
+2.	OU- User
+3.	
+o	IT_Department OU-right click New -> User select
+
+o	First name: Lab | Last name: User1 | User logon name: labuser1 (labuser1@lopa.com) -Next 
+
+o	Password: set -----User must change password at next logon uncheck Password never expires --select-> Next -> Finish 
+
+
+5.	Security Group
+6.	
+o	IT_Department OU-right click New -> Group select
+
+
+o	Group name: IT_Admins (Group scope: Global, Group type: Security) ---OK 
+
+o	
+o	IT_Admins ------double click-----Members -> Add ---click-> labuser1 Check Names -> OK -> Apply -> OK । (
+
+২: Group Policy Object (GPO) 
+
+o	Server Manager -> Tools -> Group Policy Management-click
+
+o	Left side Forest: lopa.com -> Domains -> lopa.com expand and find IT_Department OU-
+o	
+
+2.	new GPO create and link OU
+3.	
+o	IT_Department OU-right click Create a GPO in this domain, and Link it here... select
+
+
+o	Name: Block_Control_Panel_GPO ---OK
+
+
+GPO-
+
+o	Block_Control_Panel_GPO-right click and  Edit... select
+
+o	: User Configuration -> Policies -> Administrative Templates -> Control Panel
+
+o	Right side Prohibit access to Control Panel and PC settings-double click
+
+o	Enabled click Apply -> OK ---Group Policy Management Editor off
+
+
+
+Windows Server-powershell:
+
+gpupdate /force
+
+verify Computer Policy update has completed successfully andUser Policy update has completed successfully 
+
+৪: Windows 10 
+
+o	Windows 10 ---Sign out ---Other user select
+
+o	Username: LOPA\labuser1 and password ---Lab@1234 login
+
+2.	GPO
+3.	
+o	Windows 10-এ Win + R click---- control ----Enter
+
+o	
+o	This operation has been cancelled due to restrictions in effect on this computer. Please contact your system administrator." 
+
+(Windows 10-এর CMD-    gpresult /r
+
+
+
+
+
+
+
+
 
