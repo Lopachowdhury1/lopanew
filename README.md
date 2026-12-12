@@ -434,6 +434,11 @@ cp ~/bh_data/20261212024012_bloodhound.zip /home/kali/Desktop/ && chmod 644 /hom
 •	Verify: Top-right ba Administration -> File Ingest tab-e upload status Complete 
 
 
+EXPLORE-CYPHER
+
+MATCH p=shortestPath((u:User)-[*1..]->(g:Group {name:"DOMAIN ADMINS@LOPA.COM"})) RETURN p
+
+
 
 
 
